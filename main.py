@@ -9,7 +9,10 @@ the verdict, so the defence and the sentence come from the same member.
 
 import os
 
-# The entry text: 28 characters, one line, no explanation needed.
+# The entry text: 27 characters, one line. It names the relationship, not
+# the room: the agent walks into the chat needing a lawyer and finds the
+# judge already sitting in that chair. Short enough to read as a real
+# group-chat name, and the joke lands on the first read.
 ENTRY = "My Lawyer Is Also the Judge"
 
 OUTPUT_DIR = "/output"
